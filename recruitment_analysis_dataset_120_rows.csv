@@ -1,0 +1,121 @@
+Candidate_ID,Candidate_Name,Job_Role,Department,Source_of_Hire,Recruiter_Name,Application_Date,Interview_Date,Interview_Status,Offer_Released,Offer_Accepted,Joining_Date,CTC_Offered_LPA,Time_to_Fill_Days
+1001,Saurabh Mishra,Sales Executive,Sales,Naukri,Neeraj,01-02-2024,07-02-2024,Selected,Yes,No,,6.2,29
+1002,Neha Verma,Accounts Executive,Finance,Referral,Riya,04-01-2024,08-01-2024,Selected,Yes,Yes,18-01-2024,5.3,14
+1003,Kriti Kapoor,Admin Executive,Admin,Company Website,Pallavi,29-01-2024,08-02-2024,Rejected,No,No,,6.5,12
+1004,Rohit Singh,Admin Executive,Admin,Referral,Neeraj,05-02-2024,10-02-2024,Selected,Yes,Yes,23-02-2024,3.0,18
+1005,Neha Verma,Customer Support,Support,Indeed,Neeraj,13-04-2024,16-04-2024,Rejected,No,No,,5.2,24
+1006,Neha Verma,Accounts Executive,Finance,Indeed,Neeraj,14-03-2024,20-03-2024,Rejected,No,No,,2.7,19
+1007,Karan Gupta,Sales Executive,Sales,LinkedIn,Riya,18-02-2024,25-02-2024,Rejected,No,No,,6.7,17
+1008,Anjali Rao,Customer Support,Support,LinkedIn,Neeraj,30-03-2024,03-04-2024,Rejected,No,No,,3.4,19
+1009,Rohit Singh,Operations Executive,Operations,Referral,Neeraj,28-04-2024,04-05-2024,Rejected,No,No,,6.7,13
+1010,Pooja Mehta,Relationship Officer,Sales,Naukri,Neeraj,21-02-2024,28-02-2024,Selected,Yes,Yes,19-03-2024,3.6,27
+1011,Sneha Iyer,Operations Executive,Operations,Company Website,Pallavi,19-01-2024,26-01-2024,Selected,Yes,Yes,13-02-2024,6.2,25
+1012,Vikas Malhotra,Accounts Executive,Finance,Referral,Neeraj,29-01-2024,03-02-2024,Rejected,No,No,,3.0,13
+1013,Neha Verma,HR Executive,HR,Company Website,Ankit,11-04-2024,20-04-2024,Rejected,No,No,,4.4,26
+1014,Rahul Jain,Customer Support,Support,Consultancy,Riya,28-03-2024,01-04-2024,Rejected,No,No,,5.2,20
+1015,Saurabh Mishra,Customer Support,Support,Naukri,Neeraj,25-02-2024,01-03-2024,Rejected,No,No,,7.3,20
+1016,Rahul Jain,Relationship Officer,Sales,LinkedIn,Riya,21-04-2024,28-04-2024,On Hold,No,No,,5.0,18
+1017,Rohit Singh,Customer Support,Support,LinkedIn,Riya,17-03-2024,25-03-2024,Rejected,No,No,,3.1,23
+1018,Karan Gupta,HR Executive,HR,Naukri,Ankit,22-04-2024,26-04-2024,Selected,Yes,Yes,08-05-2024,7.4,16
+1019,Rahul Jain,Relationship Officer,Sales,LinkedIn,Ankit,25-03-2024,04-04-2024,On Hold,No,No,,3.3,28
+1020,Priya Nair,Operations Executive,Operations,LinkedIn,Ankit,01-04-2024,08-04-2024,Selected,Yes,Yes,29-04-2024,4.7,28
+1021,Rahul Jain,Operations Executive,Operations,Naukri,Ankit,29-01-2024,02-02-2024,Selected,Yes,Yes,19-02-2024,5.4,21
+1022,Amit Sharma,Sales Executive,Sales,Company Website,Riya,30-01-2024,03-02-2024,On Hold,No,No,,6.8,14
+1023,Rahul Jain,HR Executive,HR,Indeed,Pallavi,28-01-2024,02-02-2024,Rejected,No,No,,6.9,30
+1024,Sneha Iyer,HR Executive,HR,Referral,Pallavi,25-01-2024,29-01-2024,Selected,Yes,Yes,21-02-2024,4.6,27
+1025,Kriti Kapoor,Sales Executive,Sales,Company Website,Riya,08-01-2024,17-01-2024,Rejected,No,No,,6.5,15
+1026,Pooja Mehta,HR Executive,HR,LinkedIn,Pallavi,18-01-2024,27-01-2024,Selected,Yes,Yes,08-02-2024,4.7,21
+1027,Rahul Jain,Sales Executive,Sales,Naukri,Riya,12-01-2024,18-01-2024,Selected,Yes,Yes,03-02-2024,6.8,22
+1028,Amit Sharma,HR Executive,HR,Referral,Riya,19-02-2024,26-02-2024,On Hold,No,No,,6.4,21
+1029,Vikas Malhotra,Admin Executive,Admin,Company Website,Pallavi,20-01-2024,26-01-2024,Selected,Yes,Yes,06-02-2024,6.2,17
+1030,Amit Sharma,Sales Executive,Sales,Consultancy,Pallavi,05-03-2024,10-03-2024,Selected,Yes,Yes,25-03-2024,2.8,20
+1031,Neha Verma,Admin Executive,Admin,LinkedIn,Pallavi,16-01-2024,22-01-2024,Rejected,No,No,,2.7,14
+1032,Vikas Malhotra,Admin Executive,Admin,Consultancy,Neeraj,29-04-2024,06-05-2024,Selected,Yes,Yes,23-05-2024,3.8,24
+1033,Rohit Singh,Admin Executive,Admin,Company Website,Neeraj,28-02-2024,07-03-2024,On Hold,No,No,,7.2,12
+1034,Sneha Iyer,Accounts Executive,Finance,Consultancy,Riya,10-01-2024,16-01-2024,Rejected,No,No,,3.2,23
+1035,Neha Verma,HR Executive,HR,Indeed,Neeraj,21-01-2024,31-01-2024,On Hold,No,No,,6.0,28
+1036,Amit Sharma,Admin Executive,Admin,Consultancy,Neeraj,29-04-2024,03-05-2024,On Hold,No,No,,3.2,15
+1037,Neha Verma,Admin Executive,Admin,Consultancy,Ankit,04-02-2024,11-02-2024,Rejected,No,No,,6.1,18
+1038,Saurabh Mishra,Admin Executive,Admin,Indeed,Pallavi,02-02-2024,05-02-2024,Selected,Yes,Yes,23-02-2024,2.7,21
+1039,Anjali Rao,Relationship Officer,Sales,LinkedIn,Neeraj,21-01-2024,31-01-2024,Rejected,No,No,,4.6,12
+1040,Neha Verma,Sales Executive,Sales,Company Website,Ankit,10-03-2024,13-03-2024,On Hold,No,No,,5.4,16
+1041,Vikas Malhotra,HR Executive,HR,Naukri,Neeraj,16-02-2024,19-02-2024,On Hold,No,No,,3.6,19
+1042,Saurabh Mishra,Sales Executive,Sales,Indeed,Pallavi,20-03-2024,25-03-2024,On Hold,No,No,,3.7,17
+1043,Rohit Singh,Operations Executive,Operations,Naukri,Ankit,04-04-2024,12-04-2024,Rejected,No,No,,4.6,19
+1044,Karan Gupta,HR Executive,HR,Company Website,Riya,18-02-2024,21-02-2024,On Hold,No,No,,3.6,26
+1045,Anjali Rao,Customer Support,Support,LinkedIn,Ankit,04-01-2024,10-01-2024,Selected,Yes,Yes,22-01-2024,7.3,18
+1046,Karan Gupta,Customer Support,Support,Company Website,Pallavi,27-03-2024,04-04-2024,On Hold,No,No,,3.1,20
+1047,Rohit Singh,Accounts Executive,Finance,Indeed,Riya,14-01-2024,23-01-2024,Selected,Yes,Yes,15-02-2024,5.5,32
+1048,Rahul Jain,Sales Executive,Sales,Referral,Ankit,02-02-2024,05-02-2024,Rejected,No,No,,2.5,29
+1049,Saurabh Mishra,Admin Executive,Admin,Company Website,Ankit,16-02-2024,25-02-2024,Selected,Yes,Yes,16-03-2024,5.6,29
+1050,Saurabh Mishra,Relationship Officer,Sales,Naukri,Neeraj,05-03-2024,12-03-2024,Rejected,No,No,,4.1,21
+1051,Rahul Jain,HR Executive,HR,LinkedIn,Pallavi,26-03-2024,04-04-2024,Rejected,No,No,,7.0,30
+1052,Karan Gupta,Operations Executive,Operations,Consultancy,Riya,08-02-2024,15-02-2024,Selected,Yes,Yes,06-03-2024,4.8,27
+1053,Sneha Iyer,Admin Executive,Admin,LinkedIn,Pallavi,11-04-2024,16-04-2024,Rejected,No,No,,3.9,22
+1054,Neha Verma,Relationship Officer,Sales,LinkedIn,Neeraj,29-01-2024,04-02-2024,Selected,Yes,No,,7.4,14
+1055,Sneha Iyer,Operations Executive,Operations,Company Website,Ankit,01-04-2024,10-04-2024,Rejected,No,No,,3.7,12
+1056,Neha Verma,Relationship Officer,Sales,Referral,Ankit,23-01-2024,02-02-2024,Selected,Yes,Yes,15-02-2024,4.8,23
+1057,Sneha Iyer,Admin Executive,Admin,Consultancy,Neeraj,06-04-2024,16-04-2024,Rejected,No,No,,6.1,28
+1058,Vikas Malhotra,Relationship Officer,Sales,Consultancy,Pallavi,24-04-2024,29-04-2024,Rejected,No,No,,4.9,20
+1059,Pooja Mehta,Relationship Officer,Sales,Company Website,Neeraj,08-04-2024,18-04-2024,Rejected,No,No,,3.9,14
+1060,Kriti Kapoor,Customer Support,Support,LinkedIn,Neeraj,12-02-2024,20-02-2024,On Hold,No,No,,2.9,16
+1061,Pooja Mehta,Operations Executive,Operations,Company Website,Ankit,31-03-2024,06-04-2024,Selected,Yes,Yes,30-04-2024,4.6,30
+1062,Pooja Mehta,Relationship Officer,Sales,Referral,Pallavi,25-04-2024,28-04-2024,On Hold,No,No,,6.3,24
+1063,Sneha Iyer,Sales Executive,Sales,Indeed,Neeraj,06-04-2024,15-04-2024,On Hold,No,No,,7.3,25
+1064,Rahul Jain,Admin Executive,Admin,Company Website,Ankit,03-03-2024,09-03-2024,Selected,Yes,Yes,31-03-2024,4.2,28
+1065,Saurabh Mishra,Relationship Officer,Sales,Referral,Ankit,17-04-2024,27-04-2024,On Hold,No,No,,7.4,29
+1066,Amit Sharma,Operations Executive,Operations,Consultancy,Riya,11-01-2024,20-01-2024,Selected,Yes,Yes,31-01-2024,3.8,20
+1067,Anjali Rao,HR Executive,HR,Referral,Neeraj,13-02-2024,22-02-2024,Selected,Yes,Yes,16-03-2024,3.8,32
+1068,Neha Verma,Operations Executive,Operations,Naukri,Riya,14-02-2024,20-02-2024,Rejected,No,No,,6.4,13
+1069,Amit Sharma,HR Executive,HR,LinkedIn,Riya,20-03-2024,25-03-2024,Selected,Yes,Yes,07-04-2024,5.3,18
+1070,Pooja Mehta,Operations Executive,Operations,Company Website,Neeraj,08-04-2024,16-04-2024,Selected,Yes,Yes,29-04-2024,6.4,21
+1071,Rohit Singh,Customer Support,Support,Naukri,Riya,28-04-2024,05-05-2024,Rejected,No,No,,7.0,24
+1072,Vikas Malhotra,Admin Executive,Admin,LinkedIn,Riya,16-03-2024,22-03-2024,Selected,Yes,Yes,04-04-2024,6.5,19
+1073,Priya Nair,Relationship Officer,Sales,Naukri,Neeraj,09-03-2024,18-03-2024,Rejected,No,No,,2.8,22
+1074,Amit Sharma,Relationship Officer,Sales,Referral,Pallavi,14-01-2024,23-01-2024,On Hold,No,No,,5.7,26
+1075,Kriti Kapoor,HR Executive,HR,Referral,Ankit,03-04-2024,10-04-2024,Rejected,No,No,,7.1,27
+1076,Sneha Iyer,Operations Executive,Operations,Company Website,Neeraj,11-02-2024,17-02-2024,On Hold,No,No,,2.9,26
+1077,Pooja Mehta,Relationship Officer,Sales,Referral,Pallavi,13-02-2024,16-02-2024,Rejected,No,No,,4.1,27
+1078,Pooja Mehta,Customer Support,Support,Indeed,Neeraj,05-02-2024,12-02-2024,Rejected,No,No,,5.1,18
+1079,Neha Verma,HR Executive,HR,Company Website,Pallavi,03-03-2024,09-03-2024,Rejected,No,No,,5.7,27
+1080,Sneha Iyer,Relationship Officer,Sales,Naukri,Riya,07-02-2024,13-02-2024,Rejected,No,No,,3.7,30
+1081,Anjali Rao,Operations Executive,Operations,Consultancy,Neeraj,24-02-2024,03-03-2024,Selected,Yes,Yes,22-03-2024,3.8,27
+1082,Neha Verma,Admin Executive,Admin,LinkedIn,Neeraj,16-01-2024,21-01-2024,Selected,Yes,Yes,08-02-2024,6.1,23
+1083,Rahul Jain,Accounts Executive,Finance,Indeed,Riya,16-04-2024,22-04-2024,Selected,Yes,Yes,11-05-2024,2.6,25
+1084,Rahul Jain,HR Executive,HR,Indeed,Riya,07-01-2024,14-01-2024,Rejected,No,No,,3.1,27
+1085,Neha Verma,Relationship Officer,Sales,Naukri,Neeraj,01-03-2024,11-03-2024,Rejected,No,No,,3.4,13
+1086,Karan Gupta,Relationship Officer,Sales,Referral,Riya,15-04-2024,19-04-2024,Rejected,No,No,,2.9,13
+1087,Rohit Singh,HR Executive,HR,Consultancy,Neeraj,11-01-2024,17-01-2024,Selected,Yes,Yes,03-02-2024,6.4,23
+1088,Vikas Malhotra,Operations Executive,Operations,Referral,Neeraj,20-04-2024,29-04-2024,Selected,Yes,Yes,12-05-2024,7.2,22
+1089,Pooja Mehta,Admin Executive,Admin,LinkedIn,Neeraj,25-03-2024,29-03-2024,Selected,Yes,No,,2.9,12
+1090,Vikas Malhotra,Operations Executive,Operations,Company Website,Pallavi,07-02-2024,10-02-2024,Selected,Yes,Yes,05-03-2024,2.9,27
+1091,Pooja Mehta,Customer Support,Support,Company Website,Ankit,24-02-2024,28-02-2024,Rejected,No,No,,5.7,20
+1092,Rohit Singh,Sales Executive,Sales,Naukri,Ankit,11-04-2024,18-04-2024,Rejected,No,No,,6.6,21
+1093,Sneha Iyer,Sales Executive,Sales,Referral,Neeraj,30-03-2024,08-04-2024,On Hold,No,No,,5.0,27
+1094,Sneha Iyer,Sales Executive,Sales,Consultancy,Riya,23-04-2024,02-05-2024,Rejected,No,No,,5.5,12
+1095,Neha Verma,HR Executive,HR,Company Website,Riya,07-04-2024,14-04-2024,Rejected,No,No,,6.3,17
+1096,Sneha Iyer,Accounts Executive,Finance,Company Website,Pallavi,27-04-2024,04-05-2024,Selected,Yes,Yes,29-05-2024,7.3,32
+1097,Sneha Iyer,Customer Support,Support,Referral,Neeraj,11-02-2024,15-02-2024,On Hold,No,No,,4.1,27
+1098,Karan Gupta,Admin Executive,Admin,Referral,Riya,28-02-2024,03-03-2024,Selected,Yes,Yes,25-03-2024,6.8,26
+1099,Amit Sharma,Admin Executive,Admin,Consultancy,Pallavi,22-02-2024,25-02-2024,Selected,Yes,Yes,21-03-2024,5.6,28
+1100,Amit Sharma,HR Executive,HR,Indeed,Ankit,28-04-2024,05-05-2024,Rejected,No,No,,6.0,15
+1101,Amit Sharma,Admin Executive,Admin,Consultancy,Ankit,31-03-2024,05-04-2024,Selected,Yes,No,,4.5,19
+1102,Neha Verma,Operations Executive,Operations,Naukri,Ankit,04-03-2024,11-03-2024,Rejected,No,No,,3.9,27
+1103,Sneha Iyer,HR Executive,HR,Referral,Ankit,19-02-2024,25-02-2024,On Hold,No,No,,5.0,16
+1104,Neha Verma,Customer Support,Support,Referral,Neeraj,29-04-2024,06-05-2024,On Hold,No,No,,3.9,21
+1105,Priya Nair,Accounts Executive,Finance,Company Website,Pallavi,20-04-2024,25-04-2024,Rejected,No,No,,4.9,22
+1106,Rahul Jain,Relationship Officer,Sales,Consultancy,Pallavi,28-02-2024,07-03-2024,On Hold,No,No,,7.4,19
+1107,Priya Nair,Operations Executive,Operations,LinkedIn,Pallavi,06-01-2024,14-01-2024,Rejected,No,No,,6.0,24
+1108,Vikas Malhotra,Admin Executive,Admin,Company Website,Ankit,04-03-2024,07-03-2024,Selected,Yes,Yes,27-03-2024,6.8,23
+1109,Sneha Iyer,Sales Executive,Sales,Consultancy,Pallavi,02-01-2024,07-01-2024,Rejected,No,No,,5.8,16
+1110,Neha Verma,Operations Executive,Operations,Indeed,Neeraj,20-03-2024,29-03-2024,Rejected,No,No,,6.8,29
+1111,Vikas Malhotra,Customer Support,Support,Company Website,Pallavi,21-04-2024,24-04-2024,Rejected,No,No,,3.7,21
+1112,Pooja Mehta,Admin Executive,Admin,Naukri,Pallavi,13-01-2024,17-01-2024,Rejected,No,No,,6.0,12
+1113,Amit Sharma,Customer Support,Support,Naukri,Neeraj,15-02-2024,23-02-2024,Rejected,No,No,,3.7,25
+1114,Priya Nair,Admin Executive,Admin,LinkedIn,Ankit,23-01-2024,27-01-2024,Rejected,No,No,,4.4,19
+1115,Sneha Iyer,Accounts Executive,Finance,LinkedIn,Ankit,29-02-2024,07-03-2024,Rejected,No,No,,5.8,26
+1116,Karan Gupta,Admin Executive,Admin,Consultancy,Ankit,10-01-2024,20-01-2024,On Hold,No,No,,7.4,21
+1117,Saurabh Mishra,Operations Executive,Operations,Company Website,Neeraj,28-02-2024,06-03-2024,Selected,Yes,Yes,31-03-2024,3.0,32
+1118,Vikas Malhotra,Accounts Executive,Finance,Indeed,Neeraj,30-03-2024,06-04-2024,Selected,Yes,Yes,28-04-2024,3.9,29
+1119,Priya Nair,Relationship Officer,Sales,Company Website,Riya,26-04-2024,06-05-2024,On Hold,No,No,,7.0,19
+1120,Priya Nair,Relationship Officer,Sales,Indeed,Ankit,22-03-2024,28-03-2024,Rejected,No,No,,5.9,16
